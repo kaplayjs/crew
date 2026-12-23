@@ -13,5 +13,13 @@ export const sparklesData: SpriteCrewItem = {
     origin: "Official",
     sprite: sparklesSprite,
     outlined: sparklesSpriteO,
-    searchTerms: ["magic"],
+    searchTerms: [
+        "magic",
+        "miracle",
+        "winter",
+        "ka-mas",
+        "x-mas",
+        "christmas",
+        "halloween",
+    ],
 };

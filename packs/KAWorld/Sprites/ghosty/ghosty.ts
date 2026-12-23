@@ -34,4 +34,5 @@ export const ghostyData: SpriteCrewItem = {
         weight: 0,
         gender: 2,
     },
+    searchTerms: ["halloween"],
 };

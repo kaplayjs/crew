@@ -35,4 +35,5 @@ export const zombeanData: SpriteCrewItem = {
         species: "bean",
         weight: 0.001,
     },
+    searchTerms: ["halloween"],
 };

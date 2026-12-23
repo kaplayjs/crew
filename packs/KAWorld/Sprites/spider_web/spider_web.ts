@@ -13,4 +13,5 @@ export const spider_webData: SpriteCrewItem = {
     origin: "Official",
     sprite: spider_webSprite,
     outlined: spider_webSpriteO,
+    searchTerms: ["cobweb", "halloween"],
 };

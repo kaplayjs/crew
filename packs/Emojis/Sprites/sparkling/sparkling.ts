@@ -1,7 +1,7 @@
 import type { SpriteCrewItem } from "@/types/crew";
 import sparklingSpriteO from "./sparkling-o.gif";
-import sparklingSprite from "./sparkling.gif";
 import sparklingSpriteSheetO from "./sparkling-o.png";
+import sparklingSprite from "./sparkling.gif";
 import sparklingSpriteSheet from "./sparkling.png";
 
 export const sparklingData: SpriteCrewItem = {
@@ -15,7 +15,16 @@ export const sparklingData: SpriteCrewItem = {
     origin: "Official",
     sprite: sparklingSprite,
     outlined: sparklingSpriteO,
-    searchTerms: ["sparkles", "magic"],
+    searchTerms: [
+        "sparkles",
+        "magic",
+        "miracle",
+        "winter",
+        "ka-mas",
+        "x-mas",
+        "christmas",
+        "halloween",
+    ],
     spritesheet: {
         sprite: sparklingSpriteSheet,
         outlined: sparklingSpriteSheetO,

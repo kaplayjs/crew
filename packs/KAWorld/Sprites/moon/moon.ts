@@ -13,4 +13,5 @@ export const moonData: SpriteCrewItem = {
     origin: "Official",
     sprite: moonSprite,
     outlined: moonSpriteO,
+    searchTerms: ["halloween"],
 };

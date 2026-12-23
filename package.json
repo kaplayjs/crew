@@ -1,7 +1,7 @@
 {
   "name": "@kaplayjs/crew",
   "description": "The home of the KAPLAY assets.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
@@ -32,7 +32,8 @@
     "prepare": "husky",
     "test": "esbuild test.ts --bundle --outdir=www --watch --servedir=www",
     "generate": "node --experimental-strip-types scripts/generate.ts",
-    "check": "tsc --noEmit --skipLibCheck --strict"
+    "check": "tsc --noEmit --skipLibCheck --strict",
+    "fmt": "dprint fmt"
   },
   "peerDependencies": {
     "typescript": "^5.0.0"

@@ -13,5 +13,5 @@ export const lightningData: SpriteCrewItem = {
     origin: "Official",
     sprite: lightningSprite,
     outlined: lightningSpriteO,
-    searchTerms: ["electricity"],
+    searchTerms: ["electricity", "halloween"],
 };

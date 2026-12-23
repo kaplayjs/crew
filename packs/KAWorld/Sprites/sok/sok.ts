@@ -20,8 +20,8 @@ export const sokData: SpriteCrewItem = {
                 "The first time a blog post started to wearing socks, the legendary one",
             link: "https://kaplayjs.com/blog/sok5",
             type: "other",
-            canon: true
-        }
+            canon: true,
+        },
     ],
-    searchTerms: ["sock"],
+    searchTerms: ["sock", "winter", "ka-mas", "x-mas", "christmas"],
 };

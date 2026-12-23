@@ -25,4 +25,5 @@ export const gigagantrumData: SpriteCrewItem = {
         weight: 100,
         gender: 2,
     },
+    searchTerms: ["halloween"],
 };

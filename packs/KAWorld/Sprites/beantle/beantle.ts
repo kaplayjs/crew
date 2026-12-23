@@ -25,5 +25,5 @@ export const beantleData: SpriteCrewItem = {
         species: "bean",
         gender: 0,
     },
-    searchTerms: ["beetle", "lady", "bug"],
+    searchTerms: ["beetle", "lady", "bug", "halloween"],
 };

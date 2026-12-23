@@ -14,4 +14,5 @@ export const starData: SpriteCrewItem = {
     origin: "Official",
     sprite: starSprite,
     outlined: starSpriteO,
+    searchTerms: ["winter", "ka-mas", "x-mas", "christmas"],
 };

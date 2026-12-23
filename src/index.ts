@@ -22,8 +22,15 @@ import { old_kaplaygroundData as internal_old_kaplaygroundData } from "../packs/
 import { beantData as internal_beantData } from "../packs/Emojis/Sprites/beant/beant";
 import { beenData as internal_beenData } from "../packs/Emojis/Sprites/been/been";
 import { beenkingData as internal_beenkingData } from "../packs/Emojis/Sprites/beenking/beenking";
+import { belfData as internal_belfData } from "../packs/Emojis/Sprites/belf/belf";
+import { breanData as internal_breanData } from "../packs/Emojis/Sprites/brean/brean";
 import { burpman_burpingData as internal_burpman_burpingData } from "../packs/Emojis/Sprites/burpman_burping/burpman_burping";
 import { firingData as internal_firingData } from "../packs/Emojis/Sprites/firing/firing";
+import { huldaData as internal_huldaData } from "../packs/Emojis/Sprites/hulda/hulda";
+import { huldingData as internal_huldingData } from "../packs/Emojis/Sprites/hulding/hulding";
+import { marklausData as internal_marklausData } from "../packs/Emojis/Sprites/marklaus/marklaus";
+import { markoolData as internal_markoolData } from "../packs/Emojis/Sprites/markool/markool";
+import { morkData as internal_morkData } from "../packs/Emojis/Sprites/mork/mork";
 import { pogData as internal_pogData } from "../packs/Emojis/Sprites/pog/pog";
 import { sparklingData as internal_sparklingData } from "../packs/Emojis/Sprites/sparkling/sparkling";
 import { wizardingData as internal_wizardingData } from "../packs/Emojis/Sprites/wizarding/wizarding";
@@ -59,6 +66,7 @@ import { saveData as internal_saveData } from "../packs/Icons/Sprites/save/save"
 import { searchData as internal_searchData } from "../packs/Icons/Sprites/search/search";
 import { shareData as internal_shareData } from "../packs/Icons/Sprites/share/share";
 import { soundsData as internal_soundsData } from "../packs/Icons/Sprites/sounds/sounds";
+import { stopData as internal_stopData } from "../packs/Icons/Sprites/stop/stop";
 import { strangerData as internal_strangerData } from "../packs/Icons/Sprites/stranger/stranger";
 import { toolboxData as internal_toolboxData } from "../packs/Icons/Sprites/toolbox/toolbox";
 import { trashData as internal_trashData } from "../packs/Icons/Sprites/trash/trash";
@@ -74,6 +82,9 @@ import { bagData as internal_bagData } from "../packs/KAWorld/Sprites/bag/bag";
 import { beanData as internal_beanData } from "../packs/KAWorld/Sprites/bean/bean";
 import { beantleData as internal_beantleData } from "../packs/KAWorld/Sprites/beantle/beantle";
 import { boboData as internal_boboData } from "../packs/KAWorld/Sprites/bobo/bobo";
+import { boxData as internal_boxData } from "../packs/KAWorld/Sprites/box/box";
+import { box_sturdyData as internal_box_sturdyData } from "../packs/KAWorld/Sprites/box_sturdy/box_sturdy";
+import { box_targetData as internal_box_targetData } from "../packs/KAWorld/Sprites/box_target/box_target";
 import { btflyData as internal_btflyData } from "../packs/KAWorld/Sprites/btfly/btfly";
 import { burpmanData as internal_burpmanData } from "../packs/KAWorld/Sprites/burpman/burpman";
 import { cloudData as internal_cloudData } from "../packs/KAWorld/Sprites/cloud/cloud";
@@ -82,10 +93,12 @@ import { cursorData as internal_cursorData } from "../packs/KAWorld/Sprites/curs
 import { doorData as internal_doorData } from "../packs/KAWorld/Sprites/door/door";
 import { eggData as internal_eggData } from "../packs/KAWorld/Sprites/egg/egg";
 import { egg_crackData as internal_egg_crackData } from "../packs/KAWorld/Sprites/egg_crack/egg_crack";
+import { elf_hatData as internal_elf_hatData } from "../packs/KAWorld/Sprites/elf_hat/elf_hat";
 import { fireData as internal_fireData } from "../packs/KAWorld/Sprites/fire/fire";
 import { flowyData as internal_flowyData } from "../packs/KAWorld/Sprites/flowy/flowy";
 import { ghostinyData as internal_ghostinyData } from "../packs/KAWorld/Sprites/ghostiny/ghostiny";
 import { ghostyData as internal_ghostyData } from "../packs/KAWorld/Sprites/ghosty/ghosty";
+import { giftData as internal_giftData } from "../packs/KAWorld/Sprites/gift/gift";
 import { gigagantrumData as internal_gigagantrumData } from "../packs/KAWorld/Sprites/gigagantrum/gigagantrum";
 import { gladyData as internal_gladyData } from "../packs/KAWorld/Sprites/glady/glady";
 import { goldflyData as internal_goldflyData } from "../packs/KAWorld/Sprites/goldfly/goldfly";
@@ -114,7 +127,9 @@ import { pineappleData as internal_pineappleData } from "../packs/KAWorld/Sprite
 import { pointerData as internal_pointerData } from "../packs/KAWorld/Sprites/pointer/pointer";
 import { portalData as internal_portalData } from "../packs/KAWorld/Sprites/portal/portal";
 import { pumpkaData as internal_pumpkaData } from "../packs/KAWorld/Sprites/pumpka/pumpka";
+import { santa_hatData as internal_santa_hatData } from "../packs/KAWorld/Sprites/santa_hat/santa_hat";
 import { skullerData as internal_skullerData } from "../packs/KAWorld/Sprites/skuller/skuller";
+import { snowflakeData as internal_snowflakeData } from "../packs/KAWorld/Sprites/snowflake/snowflake";
 import { sokData as internal_sokData } from "../packs/KAWorld/Sprites/sok/sok";
 import { sparkData as internal_sparkData } from "../packs/KAWorld/Sprites/spark/spark";
 import { sparkleData as internal_sparkleData } from "../packs/KAWorld/Sprites/sparkle/sparkle";
@@ -248,21 +263,6 @@ export const kaplayData: CrewAsset = {
         },
     },
 };
-export const kaplay_dinoData: CrewAsset = {
-    ...internal_kaplay_dinoData,
-    kind: "Sprite",
-    pack: "Brand",
-    imports: {
-        importInCrew: {
-            original: "loadCrew(\"sprite\", \"kaplay_dino\");",
-            outlined: "loadCrew(\"sprite\", \"kaplay_dino-o\");",
-        },
-        importInPG: {
-            original: "loadSprite(\"kaplay_dino\", \"/crew/kaplay_dino.png\");",
-            outlined: "loadSprite(\"kaplay_dino-o\", \"/crew/kaplay_dino-o.png\");",
-        },
-    },
-};
 export const kaplaygroundData: CrewAsset = {
     ...internal_kaplaygroundData,
     kind: "Sprite",
@@ -273,8 +273,10 @@ export const kaplaygroundData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"kaplayground-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"kaplayground\", \"/crew/kaplayground.png\");",
-            outlined: "loadSprite(\"kaplayground-o\", \"/crew/kaplayground-o.png\");",
+            original:
+                "loadSprite(\"kaplayground\", \"/crew/kaplayground.png\");",
+            outlined:
+                "loadSprite(\"kaplayground-o\", \"/crew/kaplayground-o.png\");",
         },
     },
 };
@@ -288,8 +290,26 @@ export const kaplayground_dinoData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"kaplayground_dino-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"kaplayground_dino\", \"/crew/kaplayground_dino.png\");",
-            outlined: "loadSprite(\"kaplayground_dino-o\", \"/crew/kaplayground_dino-o.png\");",
+            original:
+                "loadSprite(\"kaplayground_dino\", \"/crew/kaplayground_dino.png\");",
+            outlined:
+                "loadSprite(\"kaplayground_dino-o\", \"/crew/kaplayground_dino-o.png\");",
+        },
+    },
+};
+export const kaplay_dinoData: CrewAsset = {
+    ...internal_kaplay_dinoData,
+    kind: "Sprite",
+    pack: "Brand",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"kaplay_dino\");",
+            outlined: "loadCrew(\"sprite\", \"kaplay_dino-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"kaplay_dino\", \"/crew/kaplay_dino.png\");",
+            outlined:
+                "loadSprite(\"kaplay_dino-o\", \"/crew/kaplay_dino-o.png\");",
         },
     },
 };
@@ -304,7 +324,8 @@ export const old_kaplayData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"old_kaplay\", \"/crew/old_kaplay.png\");",
-            outlined: "loadSprite(\"old_kaplay-o\", \"/crew/old_kaplay-o.png\");",
+            outlined:
+                "loadSprite(\"old_kaplay-o\", \"/crew/old_kaplay-o.png\");",
         },
     },
 };
@@ -318,8 +339,10 @@ export const old_kaplaygroundData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"old_kaplayground-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"old_kaplayground\", \"/crew/old_kaplayground.png\");",
-            outlined: "loadSprite(\"old_kaplayground-o\", \"/crew/old_kaplayground-o.png\");",
+            original:
+                "loadSprite(\"old_kaplayground\", \"/crew/old_kaplayground.png\");",
+            outlined:
+                "loadSprite(\"old_kaplayground-o\", \"/crew/old_kaplayground-o.png\");",
         },
     },
 };
@@ -364,8 +387,40 @@ export const beenkingData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"beenking-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"beenking\", \"/crew/beenking.png\", {\n    sliceX: 9,\n    sliceY: 8,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 65,\n            loop: true,\n            speed: 62.5,\n        },\n    },\n});",
-            outlined: "loadSprite(\"beenking-o\", \"/crew/beenking-o.png\", {\n    sliceX: 9,\n    sliceY: 8,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 65,\n            loop: true,\n            speed: 62.5,\n        },\n    },\n});",
+            original:
+                "loadSprite(\"beenking\", \"/crew/beenking.png\", {\n    sliceX: 9,\n    sliceY: 8,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 65,\n            loop: true,\n            speed: 62.5,\n        },\n    },\n});",
+            outlined:
+                "loadSprite(\"beenking-o\", \"/crew/beenking-o.png\", {\n    sliceX: 9,\n    sliceY: 8,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 65,\n            loop: true,\n            speed: 62.5,\n        },\n    },\n});",
+        },
+    },
+};
+export const belfData: CrewAsset = {
+    ...internal_belfData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"belf\");",
+            outlined: "loadCrew(\"sprite\", \"belf-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"belf\", \"/crew/belf.png\");",
+            outlined: "loadSprite(\"belf-o\", \"/crew/belf-o.png\");",
+        },
+    },
+};
+export const breanData: CrewAsset = {
+    ...internal_breanData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"brean\");",
+            outlined: "loadCrew(\"sprite\", \"brean-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"brean\", \"/crew/brean.png\");",
+            outlined: "loadSprite(\"brean-o\", \"/crew/brean-o.png\");",
         },
     },
 };
@@ -379,8 +434,10 @@ export const burpman_burpingData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"burpman_burping-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"burpman_burping\", \"/crew/burpman_burping.png\", {\n    sliceX: 6,\n    sliceY: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 25,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
-            outlined: "loadSprite(\"burpman_burping-o\", \"/crew/burpman_burping-o.png\", {\n    sliceX: 6,\n    sliceY: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 25,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
+            original:
+                "loadSprite(\"burpman_burping\", \"/crew/burpman_burping.png\", {\n    sliceX: 6,\n    sliceY: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 25,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
+            outlined:
+                "loadSprite(\"burpman_burping-o\", \"/crew/burpman_burping-o.png\", {\n    sliceX: 6,\n    sliceY: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 25,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
         },
     },
 };
@@ -394,8 +451,87 @@ export const firingData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"firing-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"firing\", \"/crew/firing.png\", {\n    sliceX: 2,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 1,\n            loop: true,\n            speed: 6.67,\n        },\n    },\n});",
-            outlined: "loadSprite(\"firing-o\", \"/crew/firing-o.png\", {\n    sliceX: 2,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 1,\n            loop: true,\n            speed: 6.67,\n        },\n    },\n});",
+            original:
+                "loadSprite(\"firing\", \"/crew/firing.png\", {\n    sliceX: 2,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 1,\n            loop: true,\n            speed: 6.67,\n        },\n    },\n});",
+            outlined:
+                "loadSprite(\"firing-o\", \"/crew/firing-o.png\", {\n    sliceX: 2,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 1,\n            loop: true,\n            speed: 6.67,\n        },\n    },\n});",
+        },
+    },
+};
+export const huldaData: CrewAsset = {
+    ...internal_huldaData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"hulda\");",
+            outlined: "loadCrew(\"sprite\", \"hulda-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"hulda\", \"/crew/hulda.png\");",
+            outlined: "loadSprite(\"hulda-o\", \"/crew/hulda-o.png\");",
+        },
+    },
+};
+export const huldingData: CrewAsset = {
+    ...internal_huldingData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"hulding\");",
+            outlined: "loadCrew(\"sprite\", \"hulding-o\");",
+        },
+        importInPG: {
+            original:
+                "loadSprite(\"hulding\", \"/crew/hulding.png\", {\n    sliceX: 2,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 1,\n            loop: true,\n            speed: 3.33,\n        },\n    },\n});",
+            outlined:
+                "loadSprite(\"hulding-o\", \"/crew/hulding-o.png\", {\n    sliceX: 2,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 1,\n            loop: true,\n            speed: 3.33,\n        },\n    },\n});",
+        },
+    },
+};
+export const marklausData: CrewAsset = {
+    ...internal_marklausData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"marklaus\");",
+            outlined: "loadCrew(\"sprite\", \"marklaus-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"marklaus\", \"/crew/marklaus.png\");",
+            outlined: "loadSprite(\"marklaus-o\", \"/crew/marklaus-o.png\");",
+        },
+    },
+};
+export const markoolData: CrewAsset = {
+    ...internal_markoolData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"markool\");",
+            outlined: "loadCrew(\"sprite\", \"markool-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"markool\", \"/crew/markool.png\");",
+            outlined: "loadSprite(\"markool-o\", \"/crew/markool-o.png\");",
+        },
+    },
+};
+export const morkData: CrewAsset = {
+    ...internal_morkData,
+    kind: "Sprite",
+    pack: "Emojis",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"mork\");",
+            outlined: "loadCrew(\"sprite\", \"mork-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"mork\", \"/crew/mork.png\");",
+            outlined: "loadSprite(\"mork-o\", \"/crew/mork-o.png\");",
         },
     },
 };
@@ -424,8 +560,10 @@ export const sparklingData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"sparkling-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"sparkling\", \"/crew/sparkling.png\", {\n    sliceX: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 4,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
-            outlined: "loadSprite(\"sparkling-o\", \"/crew/sparkling-o.png\", {\n    sliceX: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 4,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
+            original:
+                "loadSprite(\"sparkling\", \"/crew/sparkling.png\", {\n    sliceX: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 4,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
+            outlined:
+                "loadSprite(\"sparkling-o\", \"/crew/sparkling-o.png\", {\n    sliceX: 5,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 4,\n            loop: true,\n            speed: 10,\n        },\n    },\n});",
         },
     },
 };
@@ -439,8 +577,10 @@ export const wizardingData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"wizarding-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"wizarding\", \"/crew/wizarding.png\", {\n    sliceX: 11,\n    sliceY: 11,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 118,\n            loop: true,\n            speed: 50,\n        },\n    },\n});",
-            outlined: "loadSprite(\"wizarding-o\", \"/crew/wizarding-o.png\", {\n    sliceX: 11,\n    sliceY: 11,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 118,\n            loop: true,\n            speed: 50,\n        },\n    },\n});",
+            original:
+                "loadSprite(\"wizarding\", \"/crew/wizarding.png\", {\n    sliceX: 11,\n    sliceY: 11,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 118,\n            loop: true,\n            speed: 50,\n        },\n    },\n});",
+            outlined:
+                "loadSprite(\"wizarding-o\", \"/crew/wizarding-o.png\", {\n    sliceX: 11,\n    sliceY: 11,\n    anims: {\n        \"anim\": {\n            from: 0,\n            to: 118,\n            loop: true,\n            speed: 50,\n        },\n    },\n});",
         },
     },
 };
@@ -531,7 +671,8 @@ export const check_markData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"check_mark\", \"/crew/check_mark.png\");",
-            outlined: "loadSprite(\"check_mark-o\", \"/crew/check_mark-o.png\");",
+            outlined:
+                "loadSprite(\"check_mark-o\", \"/crew/check_mark-o.png\");",
         },
     },
 };
@@ -561,7 +702,8 @@ export const controllerData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"controller\", \"/crew/controller.png\");",
-            outlined: "loadSprite(\"controller-o\", \"/crew/controller-o.png\");",
+            outlined:
+                "loadSprite(\"controller-o\", \"/crew/controller-o.png\");",
         },
     },
 };
@@ -591,7 +733,8 @@ export const cross_markData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"cross_mark\", \"/crew/cross_mark.png\");",
-            outlined: "loadSprite(\"cross_mark-o\", \"/crew/cross_mark-o.png\");",
+            outlined:
+                "loadSprite(\"cross_mark-o\", \"/crew/cross_mark-o.png\");",
         },
     },
 };
@@ -680,8 +823,10 @@ export const marks_legendData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"marks_legend-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"marks_legend\", \"/crew/marks_legend.png\");",
-            outlined: "loadSprite(\"marks_legend-o\", \"/crew/marks_legend-o.png\");",
+            original:
+                "loadSprite(\"marks_legend\", \"/crew/marks_legend.png\");",
+            outlined:
+                "loadSprite(\"marks_legend-o\", \"/crew/marks_legend-o.png\");",
         },
     },
 };
@@ -815,8 +960,10 @@ export const question_markData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"question_mark-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"question_mark\", \"/crew/question_mark.png\");",
-            outlined: "loadSprite(\"question_mark-o\", \"/crew/question_mark-o.png\");",
+            original:
+                "loadSprite(\"question_mark\", \"/crew/question_mark.png\");",
+            outlined:
+                "loadSprite(\"question_mark-o\", \"/crew/question_mark-o.png\");",
         },
     },
 };
@@ -895,6 +1042,21 @@ export const soundsData: CrewAsset = {
         },
     },
 };
+export const stopData: CrewAsset = {
+    ...internal_stopData,
+    kind: "Sprite",
+    pack: "Icons",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"stop\");",
+            outlined: "loadCrew(\"sprite\", \"stop-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"stop\", \"/crew/stop.png\");",
+            outlined: "loadSprite(\"stop-o\", \"/crew/stop-o.png\");",
+        },
+    },
+};
 export const strangerData: CrewAsset = {
     ...internal_strangerData,
     kind: "Sprite",
@@ -967,7 +1129,8 @@ export const happyData: CrewAsset = {
         },
         importInPG: {
             original: "loadBitmapFont(\"happy\", \"/crew/happy.png\", 28, 37);",
-            outlined: "loadBitmapFont(\"happy-o\", \"/crew/happy-o.png\", 36, 45);",
+            outlined:
+                "loadBitmapFont(\"happy-o\", \"/crew/happy-o.png\", 36, 45);",
         },
     },
 };
@@ -1082,6 +1245,53 @@ export const boboData: CrewAsset = {
         importInPG: {
             original: "loadSprite(\"bobo\", \"/crew/bobo.png\");",
             outlined: "loadSprite(\"bobo-o\", \"/crew/bobo-o.png\");",
+        },
+    },
+};
+export const boxData: CrewAsset = {
+    ...internal_boxData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"box\");",
+            outlined: "loadCrew(\"sprite\", \"box-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"box\", \"/crew/box.png\");",
+            outlined: "loadSprite(\"box-o\", \"/crew/box-o.png\");",
+        },
+    },
+};
+export const box_sturdyData: CrewAsset = {
+    ...internal_box_sturdyData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"box_sturdy\");",
+            outlined: "loadCrew(\"sprite\", \"box_sturdy-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"box_sturdy\", \"/crew/box_sturdy.png\");",
+            outlined:
+                "loadSprite(\"box_sturdy-o\", \"/crew/box_sturdy-o.png\");",
+        },
+    },
+};
+export const box_targetData: CrewAsset = {
+    ...internal_box_targetData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"box_target\");",
+            outlined: "loadCrew(\"sprite\", \"box_target-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"box_target\", \"/crew/box_target.png\");",
+            outlined:
+                "loadSprite(\"box_target-o\", \"/crew/box_target-o.png\");",
         },
     },
 };
@@ -1205,6 +1415,21 @@ export const egg_crackData: CrewAsset = {
         },
     },
 };
+export const elf_hatData: CrewAsset = {
+    ...internal_elf_hatData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"elf_hat\");",
+            outlined: "loadCrew(\"sprite\", \"elf_hat-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"elf_hat\", \"/crew/elf_hat.png\");",
+            outlined: "loadSprite(\"elf_hat-o\", \"/crew/elf_hat-o.png\");",
+        },
+    },
+};
 export const fireData: CrewAsset = {
     ...internal_fireData,
     kind: "Sprite",
@@ -1265,6 +1490,21 @@ export const ghostyData: CrewAsset = {
         },
     },
 };
+export const giftData: CrewAsset = {
+    ...internal_giftData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"gift\");",
+            outlined: "loadCrew(\"sprite\", \"gift-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"gift\", \"/crew/gift.png\");",
+            outlined: "loadSprite(\"gift-o\", \"/crew/gift-o.png\");",
+        },
+    },
+};
 export const gigagantrumData: CrewAsset = {
     ...internal_gigagantrumData,
     kind: "Sprite",
@@ -1276,7 +1516,8 @@ export const gigagantrumData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"gigagantrum\", \"/crew/gigagantrum.png\");",
-            outlined: "loadSprite(\"gigagantrum-o\", \"/crew/gigagantrum-o.png\");",
+            outlined:
+                "loadSprite(\"gigagantrum-o\", \"/crew/gigagantrum-o.png\");",
         },
     },
 };
@@ -1380,8 +1621,10 @@ export const how_to_be_a_bean_wizardData: CrewAsset = {
             outlined: "loadCrew(\"sprite\", \"how_to_be_a_bean_wizard-o\");",
         },
         importInPG: {
-            original: "loadSprite(\"how_to_be_a_bean_wizard\", \"/crew/how_to_be_a_bean_wizard.png\");",
-            outlined: "loadSprite(\"how_to_be_a_bean_wizard-o\", \"/crew/how_to_be_a_bean_wizard-o.png\");",
+            original:
+                "loadSprite(\"how_to_be_a_bean_wizard\", \"/crew/how_to_be_a_bean_wizard.png\");",
+            outlined:
+                "loadSprite(\"how_to_be_a_bean_wizard-o\", \"/crew/how_to_be_a_bean_wizard-o.png\");",
         },
     },
 };
@@ -1685,6 +1928,21 @@ export const pumpkaData: CrewAsset = {
         },
     },
 };
+export const santa_hatData: CrewAsset = {
+    ...internal_santa_hatData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"santa_hat\");",
+            outlined: "loadCrew(\"sprite\", \"santa_hat-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"santa_hat\", \"/crew/santa_hat.png\");",
+            outlined: "loadSprite(\"santa_hat-o\", \"/crew/santa_hat-o.png\");",
+        },
+    },
+};
 export const skullerData: CrewAsset = {
     ...internal_skullerData,
     kind: "Sprite",
@@ -1697,6 +1955,21 @@ export const skullerData: CrewAsset = {
         importInPG: {
             original: "loadSprite(\"skuller\", \"/crew/skuller.png\");",
             outlined: "loadSprite(\"skuller-o\", \"/crew/skuller-o.png\");",
+        },
+    },
+};
+export const snowflakeData: CrewAsset = {
+    ...internal_snowflakeData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"snowflake\");",
+            outlined: "loadCrew(\"sprite\", \"snowflake-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"snowflake\", \"/crew/snowflake.png\");",
+            outlined: "loadSprite(\"snowflake-o\", \"/crew/snowflake-o.png\");",
         },
     },
 };
@@ -1771,7 +2044,8 @@ export const spider_webData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"spider_web\", \"/crew/spider_web.png\");",
-            outlined: "loadSprite(\"spider_web-o\", \"/crew/spider_web-o.png\");",
+            outlined:
+                "loadSprite(\"spider_web-o\", \"/crew/spider_web-o.png\");",
         },
     },
 };
@@ -1891,7 +2165,8 @@ export const watermelonData: CrewAsset = {
         },
         importInPG: {
             original: "loadSprite(\"watermelon\", \"/crew/watermelon.png\");",
-            outlined: "loadSprite(\"watermelon-o\", \"/crew/watermelon-o.png\");",
+            outlined:
+                "loadSprite(\"watermelon-o\", \"/crew/watermelon-o.png\");",
         },
     },
 };
@@ -1921,9 +2196,9 @@ export const assets = {
     kaboom: kaboomData,
     kajam: kajamData,
     kaplay: kaplayData,
-    kaplay_dino: kaplay_dinoData,
     kaplayground: kaplaygroundData,
     kaplayground_dino: kaplayground_dinoData,
+    kaplay_dino: kaplay_dinoData,
     old_kaplay: old_kaplayData,
     old_kaplayground: old_kaplaygroundData,
 
@@ -1931,8 +2206,15 @@ export const assets = {
     beant: beantData,
     been: beenData,
     beenking: beenkingData,
+    belf: belfData,
+    brean: breanData,
     burpman_burping: burpman_burpingData,
     firing: firingData,
+    hulda: huldaData,
+    hulding: huldingData,
+    marklaus: marklausData,
+    markool: markoolData,
+    mork: morkData,
     pog: pogData,
     sparkling: sparklingData,
     wizarding: wizardingData,
@@ -1968,6 +2250,7 @@ export const assets = {
     search: searchData,
     share: shareData,
     sounds: soundsData,
+    stop: stopData,
     stranger: strangerData,
     toolbox: toolboxData,
     trash: trashData,
@@ -1983,6 +2266,9 @@ export const assets = {
     bean: beanData,
     beantle: beantleData,
     bobo: boboData,
+    box: boxData,
+    box_sturdy: box_sturdyData,
+    box_target: box_targetData,
     btfly: btflyData,
     burpman: burpmanData,
     cloud: cloudData,
@@ -1991,10 +2277,12 @@ export const assets = {
     door: doorData,
     egg: eggData,
     egg_crack: egg_crackData,
+    elf_hat: elf_hatData,
     fire: fireData,
     flowy: flowyData,
     ghostiny: ghostinyData,
     ghosty: ghostyData,
+    gift: giftData,
     gigagantrum: gigagantrumData,
     glady: gladyData,
     goldfly: goldflyData,
@@ -2023,7 +2311,9 @@ export const assets = {
     pointer: pointerData,
     portal: portalData,
     pumpka: pumpkaData,
+    santa_hat: santa_hatData,
     skuller: skullerData,
+    snowflake: snowflakeData,
     sok: sokData,
     spark: sparkData,
     sparkle: sparkleData,
