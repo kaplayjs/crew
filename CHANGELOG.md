@@ -6,16 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.1.1] - 2025-12-23
+## [2.1.1] - 2025-12-24
 
 ### Added
 
-- New sprites: - @imaginarny
-  - Mork
-  - Markool
-  - Marklaus
-  - Belf
-  - Brean
+- New Sprites: - @imaginarny
   - Santa Hat
   - Elf Hat
   - Snowflake
@@ -23,8 +18,20 @@ and this project adheres to
   - Box
   - Box Sturdy
   - Box Target
-  - Hulda (Commissioned by kaappi)
+
+- New Emojis: - @imaginarny
+  - Mork
+  - Markool
+  - Marklaus
+  - Belf
+  - Brean
+  - Hulda & Hulding (Commissioned by kaappi)
+
+- New Icons: - @imaginarny
   - Stop
+
+- Added theme-based search terms for matching sprites, such as Halloween and
+  Christmas - @imaginarny
 
 ## [2.1.0] - 2025-10-31
 
