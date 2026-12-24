@@ -96,6 +96,7 @@ import { egg_crackData as internal_egg_crackData } from "../packs/KAWorld/Sprite
 import { elf_hatData as internal_elf_hatData } from "../packs/KAWorld/Sprites/elf_hat/elf_hat";
 import { fireData as internal_fireData } from "../packs/KAWorld/Sprites/fire/fire";
 import { flowyData as internal_flowyData } from "../packs/KAWorld/Sprites/flowy/flowy";
+import { foxyData as internal_foxyData } from "../packs/KAWorld/Sprites/foxy/foxy";
 import { ghostinyData as internal_ghostinyData } from "../packs/KAWorld/Sprites/ghostiny/ghostiny";
 import { ghostyData as internal_ghostyData } from "../packs/KAWorld/Sprites/ghosty/ghosty";
 import { giftData as internal_giftData } from "../packs/KAWorld/Sprites/gift/gift";
@@ -1430,6 +1431,21 @@ export const flowyData: CrewAsset = {
         },
     },
 };
+export const foxyData: CrewAsset = {
+    ...internal_foxyData,
+    kind: "Sprite",
+    pack: "KAWorld",
+    imports: {
+        importInCrew: {
+            original: "loadCrew(\"sprite\", \"foxy\");",
+            outlined: "loadCrew(\"sprite\", \"foxy-o\");",
+        },
+        importInPG: {
+            original: "loadSprite(\"foxy\", \"/crew/foxy.png\");",
+            outlined: "loadSprite(\"foxy-o\", \"/crew/foxy-o.png\");",
+        },
+    },
+};
 export const ghostinyData: CrewAsset = {
     ...internal_ghostinyData,
     kind: "Sprite",
@@ -2245,6 +2261,7 @@ export const assets = {
     elf_hat: elf_hatData,
     fire: fireData,
     flowy: flowyData,
+    foxy: foxyData,
     ghostiny: ghostinyData,
     ghosty: ghostyData,
     gift: giftData,

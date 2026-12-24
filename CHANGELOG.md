@@ -15,6 +15,7 @@ and this project adheres to
   - Elf Hat
   - Snowflake
   - Gift
+  - Foxy
   - Box
   - Box Sturdy
   - Box Target
